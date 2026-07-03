@@ -1,4 +1,4 @@
-# Estudo Aplicado: Protocolos de Rede em Aplicações Web Distribuídas
+# Estudo Aplicado: Protocolos de Rede com aplicação no projeto integrador
 
 ## Sumário Executivo
 
@@ -719,8 +719,3 @@ nc -zv example.com 80 443 3000
 ```
 
 ---
-
-**Documento preparado como estudo técnico sobre protocolos de rede.**
-
-**Data: 19/06/2026**  
-**Versão: 2.0**
